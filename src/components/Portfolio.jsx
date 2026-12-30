@@ -43,9 +43,8 @@ const Portfolio = () => {
       underDevelopment: false,
     },
     {
-      name: 'd&d app',
-      deployedLink: 'https://temperdantrums.github.io/dnd-app',
-      repoLink: 'https://github.com/TemperDantrums/dnd-app',
+      name: 'herofolio',
+      deployedLink: 'https://herofolio.onrender.com',
       image: dndAppImage,
       stack: ['React'],
       underDevelopment: true,
