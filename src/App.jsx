@@ -24,7 +24,7 @@ function App() {
             <i className="fas fa-envelope"></i>
           </a>
           <a
-            href="https://github.com/highdynamics"
+            href="https://github.com/TemperDantrums"
             target="_blank"
             rel="noreferrer"
           >
