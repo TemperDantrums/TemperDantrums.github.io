@@ -20,7 +20,7 @@ function App() {
       <footer>
         <hr />
         <div id="footer-contact">
-          <a href="mailto:highdynamics@gmail.com">
+          <a href="mailto:temperdantrums@gmail.com">
             <i className="fas fa-envelope"></i>
           </a>
           <a
