@@ -1,6 +1,6 @@
 # Daniel Denton's Portfolio
 
-Deployed page: [Daniel Denton's portfolio website](http://highdynamics.github.io)
+Deployed page: [Daniel Denton's portfolio website](https://temperdantrums.github.io)
 
 ![Portfolio Screenshot](./src/assets/images/portfolio-screenshot.png)
 

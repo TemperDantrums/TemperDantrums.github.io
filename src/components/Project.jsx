@@ -30,14 +30,16 @@ const Project = (props) => {
             >
               <i className="fas fa-external-link-alt"></i>
             </a>
-            <a
-              className="repo-link"
-              href={repoLink}
-              target="_blank"
-              rel="noreferrer"
-            >
-              <i className="fab fa-github"></i>
-            </a>
+            {repoLink && (
+              <a
+                className="repo-link"
+                href={repoLink}
+                target="_blank"
+                rel="noreferrer"
+              >
+                <i className="fab fa-github"></i>
+              </a>
+            )}
           </div>
         </div>
       </div>

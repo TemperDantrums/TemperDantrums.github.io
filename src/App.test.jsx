@@ -40,3 +40,18 @@ test('the contact form marks each field valid once it is filled in', async () =>
   await user.type(document.querySelector('input[name=name]'), 'Ada');
   expect(required).toHaveClass('valid');
 });
+
+test('a project without a public repo shows only its live link', async () => {
+  const user = userEvent.setup();
+  render(<App />);
+
+  await user.click(screen.getByText('portfolio', { selector: 'li' }));
+  const herofolio = screen
+    .getByAltText('herofolio')
+    .closest('.project-container');
+  expect(herofolio.querySelector('.deployed-link')).toHaveAttribute(
+    'href',
+    'https://herofolio.onrender.com'
+  );
+  expect(herofolio.querySelector('.repo-link')).not.toBeInTheDocument();
+});
