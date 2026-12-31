@@ -2,7 +2,6 @@ import React from 'react';
 import Project from './Project';
 import CliProject from './CliProject';
 import effectTrackerImage from '../assets/images/effect-tracker.png';
-import techBlogImage from '../assets/images/tech-blog.png';
 import weatherDashboardImage from '../assets/images/weather-dashboard.png';
 import codeQuizImage from '../assets/images/code-quiz.png';
 import dndAppImage from '../assets/images/dnd-app.png';
@@ -16,14 +15,6 @@ const Portfolio = () => {
       repoLink: 'https://github.com/TemperDantrums/effect-tracker',
       image: effectTrackerImage,
       stack: ['React'],
-      underDevelopment: false,
-    },
-    {
-      name: 'tech blog',
-      deployedLink: 'https://murmuring-badlands-76079.herokuapp.com',
-      repoLink: 'https://github.com/TemperDantrums/tech-blog',
-      image: techBlogImage,
-      stack: ['MySql', 'Express.js', 'Node.js'],
       underDevelopment: false,
     },
     {

@@ -25,8 +25,8 @@ test('navigation switches between sections', async () => {
     screen.queryByRole('heading', { name: 'hello, and welcome' })
   ).not.toBeInTheDocument();
 
-  await user.click(screen.getByText('resume', { selector: 'li' }));
-  expect(screen.getByAltText('resume page 1')).toBeInTheDocument();
+  await user.click(screen.getByText('contact', { selector: 'li' }));
+  expect(screen.getByText('name is required')).toBeInTheDocument();
 });
 
 test('the contact form marks each field valid once it is filled in', async () => {

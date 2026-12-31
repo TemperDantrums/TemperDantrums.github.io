@@ -1,7 +1,7 @@
 import React from 'react';
 
 const Nav = ({ navSelection, setNavSelection }) => {
-  const links = ['about me', 'portfolio', 'contact', 'resume'];
+  const links = ['about me', 'portfolio', 'contact'];
 
   function handleClick(e) {
     setNavSelection(e.target.textContent);
